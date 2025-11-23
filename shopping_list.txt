@@ -1,0 +1,4 @@
+jaket,1,28000.00,true,clothes,blake,1,Zara
+headphone,1,30000.00,true,electronic,sony,3,Media Market
+milk,1,400.00,true,food,1.5%,3,penny
+apple,4,300.00,false,food,green,1,lidl

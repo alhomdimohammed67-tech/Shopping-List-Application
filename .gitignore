@@ -1,0 +1,10 @@
+# Compiled output
+out/
+
+# IDE cache files
+.vscode/
+.vs/
+
+# OS files
+.DS_Store
+Thumbs.db
